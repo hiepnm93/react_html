@@ -4,7 +4,6 @@ const Navbar = () => {
   const [languageOpen, setLanguageOpen] = useState(false);
   const [messagesOpen, setMessagesOpen] = useState(false);
   const [userOpen, setUserOpen] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
     <div className="navbar navbar-default header-highlight">
