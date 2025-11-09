@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>c1_danh_sach_aff</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Global stylesheets -->
+    <link rel="stylesheet" type="text/css" href="css/icons/icomoon/styles.css">
+    <link rel="stylesheet" type="text/css" href="css/icons/fontawesome/styles.min.css">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="css/core.css">
+    <link rel="stylesheet" type="text/css" href="css/components.css">
+    <link rel="stylesheet" type="text/css" href="css/colors.css"> 
+    <!-- custom css -->
+    <link rel="stylesheet" type="text/css" href="css/custom.css">
+    <!-- Core JS files -->
+    <script type="text/javascript" src="js/plugins/loaders/pace.min.js"></script>
+    <script type="text/javascript" src="js/core/libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="js/core/libraries/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/plugins/loaders/blockui.min.js"></script>
+    <script type="text/javascript" src="js/plugins/ui/drilldown.js"></script>
+    <!-- Theme JS files -->
+    <script type="text/javascript" src="js/core/app.js"></script>
+    <script type="text/javascript" src="js/plugins/forms/selects/bootstrap_select.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('.bootstrap-select').selectpicker();
+        }); 
+    </script>
+</head>
+<body>
+    <!-- Main navbar -->
+    <div class="navbar navbar-default header-highlight">
+            <div class="navbar-header bgBlueKT">
+                <a class="navbar-brand" href="#"><span class="textWhite font20">Dashboard</span></a>
+                <ul class="nav navbar-nav visible-xs-block">
+                    <li><a data-toggle="collapse" data-target="#navbar-mobile"><i class="icon-tree5"></i></a></li>
+                    <li><a class="sidebar-mobile-main-toggle"><i class="icon-paragraph-justify3"></i></a></li>
+                </ul>
+            </div>
+            <div class="navbar-collapse collapse" id="navbar-mobile">
+                <ul class="nav navbar-nav">
+                    <li><a class="sidebar-control sidebar-main-toggle hidden-xs"><i class="icon-paragraph-justify3"></i></a></li>
+                </ul>
+                <div class="navbar-right">
+                    <ul class="nav navbar-nav">
+                        <li class="dropdown language-switch">
+                            <a class="dropdown-toggle" data-toggle="dropdown">
+                                <img src="images/flags/gb.png" class="position-left" alt="">
+                                English
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="deutsch"><img src="images/flags/de.png" alt=""> Deutsch</a></li>
+                                <li><a class="ukrainian"><img src="images/flags/ua.png" alt=""> Українська</a></li>
+                                <li><a class="english"><img src="images/flags/gb.png" alt=""> English</a></li>
+                                <li><a class="espana"><img src="images/flags/es.png" alt=""> España</a></li>
+                                <li><a class="russian"><img src="images/flags/ru.png" alt=""> Русский</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <i class="icon-bell2"></i>
+                                <span class="visible-xs-inline-block position-right">Messages</span>
+                                <span class="badge bg-warning-400">9</span>
+                            </a>
+                            <div class="dropdown-menu dropdown-content">
+                                <div class="dropdown-content-heading">
+                                    Messages update
+                                    <ul class="icons-list">
+                                        <li><a href="#"><i class="icon-sync"></i></a></li>
+                                    </ul>
+                                </div>
+
+                                <ul class="media-list dropdown-content-body width-350">
+                                    <li class="media">
+                                        <div class="media-left">
+                                            <a href="#" class="btn border-primary text-primary btn-flat btn-rounded btn-icon btn-sm"><i class="icon-git-pull-request"></i></a>
+                                        </div>
+
+                                        <div class="media-body">
+                                            Drop the IE <a href="#">specific hacks</a> for temporal inputs
+                                            <div class="media-annotation">4 minutes ago</div>
+                                        </div>
+                                    </li>
+
+                                    <li class="media">
+                                        <div class="media-left">
+                                            <a href="#" class="btn border-warning text-warning btn-flat btn-rounded btn-icon btn-sm"><i class="icon-git-commit"></i></a>
+                                        </div>
+                                        
+                                        <div class="media-body">
+                                            Add full font overrides for popovers and tooltips
+                                            <div class="media-annotation">36 minutes ago</div>
+                                        </div>
+                                    </li>
+
+                                    <li class="media">
+                                        <div class="media-left">
+                                            <a href="#" class="btn border-info text-info btn-flat btn-rounded btn-icon btn-sm"><i class="icon-git-branch"></i></a>
+                                        </div>
+                                        
+                                        <div class="media-body">
+                                            <a href="#">Chris Arney</a> created a new <span class="text-semibold">Design</span> branch
+                                            <div class="media-annotation">2 hours ago</div>
+                                        </div>
+                                    </li>
+
+                                    <li class="media">
+                                        <div class="media-left">
+                                            <a href="#" class="btn border-success text-success btn-flat btn-rounded btn-icon btn-sm"><i class="icon-git-merge"></i></a>
+                                        </div>
+                                        
+                                        <div class="media-body">
+                                            <a href="#">Eugene Kopyov</a> merged <span class="text-semibold">Master</span> and <span class="text-semibold">Dev</span> branches
+                                            <div class="media-annotation">Dec 18, 18:36</div>
+                                        </div>
+                                    </li>
+
+                                    <li class="media">
+                                        <div class="media-left">
+                                            <a href="#" class="btn border-primary text-primary btn-flat btn-rounded btn-icon btn-sm"><i class="icon-git-pull-request"></i></a>
+                                        </div>
+                                        
+                                        <div class="media-body">
+                                            Have Carousel ignore keyboard events
+                                            <div class="media-annotation">Dec 12, 05:46</div>
+                                        </div>
+                                    </li>
+                                </ul>
+
+                                <div class="dropdown-content-footer">
+                                    <a href="#" data-popup="tooltip" title="" data-original-title="All activity"><i class="icon-menu display-block"></i></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="dropdown dropdown-user">
+                            <a class="dropdown-toggle" data-toggle="dropdown">
+                                <img src="images/placeholder.jpg" alt="">
+                                <span>Victoria</span>
+                                <i class="caret"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a href="#"><i class="icon-user-plus"></i> My profile</a></li>
+                                <li><a href="#"><i class="icon-coins"></i> My balance</a></li>
+                                <li><a href="#"><span class="badge bg-blue pull-right">58</span> <i class="icon-comment-discussion"></i> Messages</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#"><i class="icon-cog5"></i> Account settings</a></li>
+                                <li><a href="#"><i class="icon-switch2"></i> Logout</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    <!-- /main navbar -->
+    <!-- Page container -->
+    <div class="page-container">
+        <!-- Page content -->
+        <div class="page-content">
+            <!-- Main sidebar -->
+            <div class="sidebar sidebar-main bgBlueKT">
+                <div class="sidebar-content">
+                    <div class="sidebar-category sidebar-category-visible">
+                        <div class="category-content no-padding">
+                            <ul class="navigation navigation-main navigation-accordion">
+                                <li>
+                                    <a href="#"><i class="icon-users4"></i><span>Hệ thống phân phối</span></a>
+                                    <ul>
+                                        <li class="active"><a href="#">Danh sách đại lý</a></li>
+                                        <li><a href="#">Danh sách Affiliator</a></li>
+                                        <li><a href="#">Tạo đại lý</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-cart"></i><span>Đơn hàng</span></a>
+                                    <ul>
+                                        <li><a href="#">Danh sách bán lẻ</a></li>
+                                        <li><a href="#">Danh sách bán sỉ</a></li>
+                                        <li><a href="#">Danh sách Affiliate</a></li>
+                                        <li><a href="#">Tạo đơn bán lẻ</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-user-tie"></i><span>Khách hàng</span></a>
+                                    <ul>
+                                        <li><a href="#">Danh sách</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-gift"></i><span>Coupon</span></a>
+                                    <ul>
+                                        <li><a href="#">Danh sách</a></li>
+                                        <li><a href="#">Phát coupon cho đại lý</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa fa-adn"></i><span>Affiliate</span></a>
+                                    <ul>
+                                        <li><a href="#">TOP</a></li>
+                                        <li><a href="#">Video hướng dẫn</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-user-lock"></i><span>Phân quyền</span></a>
+                                    <ul>
+                                        <li><a href="#">Danh sách quản trị</a></li>
+                                        <li><a href="#">Tạo mới</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-hammer-wrench"></i><span>Công cụ</span></a>
+                                    <ul>
+                                        <li><a href="#">Các mẫu email</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-graph"></i><span>Báo cáo</span></a>
+                                    <ul>
+                                        <li><a href="#">Tổng</a></li>
+                                        <li><a href="#">Doanh thu Affiliate</a></li>
+                                        <li><a href="#">Doanh thu bán sỉ</a></li>
+                                        <li><a href="#">Xem theo đại lý</a></li>
+                                        <li><a href="#">Thanh toán</a></li>
+                                        <li><a href="#">Lịch sử thanh toán</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="icon-key"></i><span>License Key</span></a>
+                                    <ul>
+                                        <li><a href="#">Danh sách</a></li>
+                                    </ul>
+                                </li>
+                                
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- /main sidebar -->
+            <!-- Main content -->
+            <div class="content-wrapper">
+                <!-- Page header -->
+                <div class="page-header">
+                    <div class="page-header-content">
+                        <div class="page-title">
+                            <h4>
+                            	<i class="icon-arrow-left52 position-left"></i>
+                            	<span class="text-semibold">Danh sách Affiliate</span>
+                            </h4>
+                        </div>
+                    </div>
+                    <div class="breadcrumb-line breadcrumb-line-component"><a class="breadcrumb-elements-toggle"><i class="icon-menu-open"></i></a>
+                        <ul class="breadcrumb">
+                            <li><a href="#"><i class="icon-home2 position-left"></i> Home</a></li>
+                            <li><a href="#">Hệ thống phân phối</a></li>
+                            <li class="active">Danh sách Affiliate</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- /page header -->
+                <!-- Content area -->
+                <div class="content">
+                    
+                	<div class="panel panel-flat"">
+						<div class="panel-body">
+                            <div class="row">
+                                <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control" placeholder="Tên" />
+                                    </div>
+                                </div>
+                                <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control" placeholder="Email" />
+                                    </div>
+                                </div>
+                                <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control" placeholder="Số điện thoại" />
+                                    </div>
+                                </div>
+                                <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3">
+                                    <div class="form-group">
+                                        <select class="bootstrap-select" data-width="100%">
+                                            <option value="">Đại lý giới thiệu</option>
+                                            <option value="">Hà Nội</option>
+                                            <option value="">HCM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="text-right">
+                                    <a href="#" class="btn btn-primary"><span class="icon-zoomin3"></span> Tìm kiếm</a>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="table-responsive">
+                                    <table class="table table-striped table-bordered table-hover">
+                                        <thead>
+                                            <tr>
+                                                <th class="fontBold">Tên</th>
+                                                <th class="fontBold">Email</th>
+                                                <th class="fontBold">Số điện thoại</th>
+                                                <th class="fontBold">Đại lý giới thiệu</th>
+                                                <th class="fontBold">Ngày tạo</th>
+                                                <th class="fontBold text-center">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/kt.jpg" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Annabelle Doney</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Văn Trung Tín</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/brands/adwords.png" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Google Adword</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Tín Trung Nghĩa</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/brands/amazon.png" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Amazon Buffet</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Vân Trung Văn</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/brands/twitter.png" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Twitter lizzer</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Thanh Hải Sơn</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/brands/dribbble.png" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Drip Mark Twinker</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Vĩnh Lộc</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="images/brands/facebook.png" class="img-circle img-xs position-left" alt="">
+                                                    <a href="#" class="text-default text-semibold">Stip Jop</a>
+                                                </td>
+                                                <td>annabelledoney@gmail.com</td>
+                                                <td>0983304106</td>
+                                                <td>Cửa hàng Vạn Xuân</td>
+                                                <td>10:20 30/10/2017</td>
+                                                <td class="text-center">
+                                                    <span class="label label-info">kết quả kinh doanh</span>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <ul class="pagination">
+                                    <li class="disabled"><a href="#">‹</a></li>
+                                    <li class="active"><a href="#">1</a></li>
+                                    <li><a href="#">2</a></li>
+                                    <li><a href="#">3</a></li>
+                                    <li><a href="#">4</a></li>
+                                    <li><a href="#">5</a></li>
+                                    <li><a href="#">›</a></li>
+                                </ul>
+                            </div>
+                        </div>
+					</div>
+                </div>
+                <!-- /content area -->
+            </div>
+            <!-- /main content -->
+        </div>
+        <!-- /page content -->
+    </div>
+    <!-- /page container -->
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title">Thông tin chiến dịch</h4>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th class="fontBold">#</th>
+                                    <th class="fontBold">First Name</th>
+                                    <th class="fontBold">Last Name</th>
+                                    <th class="fontBold">Username</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Eugene</td>
+                                    <td>Kopyov</td>
+                                    <td>
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled" checked="checked">
+                                            Pro
+                                        </label>
+
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled">
+                                            Basic
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Victoria</td>
+                                    <td>Baker</td>
+                                    <td>
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled" checked="checked">
+                                            Pro
+                                        </label>
+
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled">
+                                            Basic
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>James</td>
+                                    <td>Alexander</td>
+                                    <td>
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled" checked="checked">
+                                            Pro
+                                        </label>
+
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled">
+                                            Basic
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>Franklin</td>
+                                    <td>Morrison</td>
+                                    <td>
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled" checked="checked">
+                                            Pro
+                                        </label>
+
+                                        <label class="checkbox-inline paddingL18">
+                                            <input type="checkbox" class="styled">
+                                            Basic
+                                        </label>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+            <!-- /.modal-content -->
+        </div>
+        <!-- /.modal-dialog -->
+    </div>
+<!-- /.modal -->
+</body>
+</html>
